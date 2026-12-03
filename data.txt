@@ -1,0 +1,3 @@
+Belajar Java itu menyenangkan.
+Exception handling membuat program tangguh.
+Selamat mengerjakan praktikum!
